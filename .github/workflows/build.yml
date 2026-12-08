@@ -28,7 +28,7 @@ jobs:
           sudo apt -yq --no-install-recommends install libjpeg-dev libpng-dev libtiff-dev
 
       - name: Setup Ruby ${{ matrix.ruby }}
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
         with:
           bundler-cache: true
           ruby-version: ${{ matrix.ruby }}
@@ -72,7 +72,7 @@ jobs:
           brew install webp libpng jpeg-turbo libtiff
 
       - name: Setup Ruby ${{ matrix.ruby }}
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
         with:
           bundler-cache: true
           ruby-version: ${{ matrix.ruby }}
@@ -105,7 +105,7 @@ jobs:
           sudo apt-get install -yq --no-install-recommends libwebp-dev libpng-dev libjpeg-dev libtiff-dev
 
       - name: Setup Ruby
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
         with:
           bundler-cache: true
           ruby-version: '4.0'
